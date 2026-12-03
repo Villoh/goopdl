@@ -35,6 +35,7 @@
                   typer
                   rich
                   httpx
+                  socksio
                   websocket-client
                   keyring
                 ];
